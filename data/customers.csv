@@ -1,0 +1,11 @@
+customer_id,first_name,last_name,email,city,signup_date
+1,Ali,Khan,ali.khan@email.com,Lahore,2023-01-15
+2,Sara,Ahmed,sara.ahmed@email.com,Karachi,2023-02-20
+3,Bilal,Raza,bilal.raza@email.com,Islamabad,2023-03-05
+4,Ayesha,Malik,ayesha.malik@email.com,Lahore,2023-03-18
+5,Usman,Tariq,usman.tariq@email.com,Faisalabad,2023-04-01
+6,Fatima,Sheikh,fatima.sheikh@email.com,Karachi,2023-04-22
+7,Hamza,Iqbal,hamza.iqbal@email.com,Multan,2023-05-10
+8,Zainab,Chaudhry,zainab.chaudhry@email.com,Lahore,2023-06-02
+9,Omar,Farooq,omar.farooq@email.com,Islamabad,2023-06-15
+10,Mahnoor,Aslam,mahnoor.aslam@email.com,Karachi,2023-07-01

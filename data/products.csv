@@ -1,0 +1,11 @@
+product_id,product_name,category,unit_price,stock_quantity
+101,Wireless Mouse,Electronics,1500,120
+102,Bluetooth Speaker,Electronics,4500,80
+103,Cotton T-Shirt,Apparel,1200,200
+104,Running Shoes,Footwear,6500,60
+105,Coffee Mug,Home,450,300
+106,Notebook,Stationery,150,500
+107,Desk Lamp,Home,2200,90
+108,Backpack,Accessories,3500,110
+109,Sunglasses,Accessories,2800,75
+110,Yoga Mat,Fitness,1800,140
