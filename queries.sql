@@ -89,3 +89,24 @@ FROM (
     GROUP BY c.customer_name, o.order_ts
 ) sub
 ORDER BY customer_name, order_ts;
+-- 9. CTE example: customers who spent above the average customer spend
+WITH customer_totals AS (
+    SELECT
+        c.customer_id,
+        c.customer_name,
+        SUM(oi.quantity * oi.unit_price) AS total_spent
+    FROM retail_store.customers c
+    JOIN retail_store.orders o ON c.customer_id = o.customer_id
+    JOIN retail_store.order_items oi ON o.order_id = oi.order_id
+    GROUP BY c.customer_id, c.customer_name
+),
+avg_spend AS (
+    SELECT AVG(total_spent) AS avg_total FROM customer_totals
+)
+SELECT
+    ct.customer_id,
+    ct.customer_name,
+    ct.total_spent
+FROM customer_totals ct, avg_spend a
+WHERE ct.total_spent > a.avg_total
+ORDER BY ct.total_spent DESC;
